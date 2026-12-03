@@ -33,7 +33,7 @@ El ecosistema funciona de extremo a extremo en cuatro etapas:
 
 ## 📸 Prototipo en Campo
 
-![Trampa inteligente IoT instalada en viñedo](ruta/a/tu/imagen-trampa.jpg)
+![Trampa inteligente IoT instalada en viñedo](https://www.neuro.uy/imagesPublicas/TrampaInsectos.png)
 *Unidad prototipo impresa en 3D con electrónica 4G integrada instalada en espaldera de viñedo.*
 
 ---
